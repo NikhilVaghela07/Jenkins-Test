@@ -42,8 +42,8 @@ pipeline {
                 sh "echo \$PASS | docker login -u \$USER --password-stdin"
                 echo "Login Done ..."
                 echo "Pushing image in Docker Hub..."
-                sh "docker tag kena:${params.BRANCH} \$USER/kena:${params.BRANCH}""
-                sh "docker push \$USER/kena:${params.BRANCH}'
+                sh "docker tag kena:${params.BRANCH} \$USER/kena:${params.BRANCH}"
+                sh "docker push \$USER/kena:${params.BRANCH}"
                 sh "docker logout"
                 }
             }
